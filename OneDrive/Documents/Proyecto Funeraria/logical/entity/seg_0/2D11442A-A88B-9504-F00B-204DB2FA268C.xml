@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2D11442A-A88B-9504-F00B-204DB2FA268C" name="Inventario">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:14:03 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID Producto" id="64696A0E-CB74-02AC-78A8-2E8AB4594DEB">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:14:10 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nombre" id="417BDD85-F542-ED40-4E05-FACC29ECA500">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:15:23 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Descripcion" id="D9E48A1E-3EF8-53D8-58CC-EC57A15F18E8">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:15:39 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Cantidad" id="2868CADA-7F48-EE39-79C6-DD26EFE7A20F">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:15:56 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="AC204867-221B-C630-F8C0-471274871CEE" name="Inventario PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:15:22 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>64696A0E-CB74-02AC-78A8-2E8AB4594DEB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

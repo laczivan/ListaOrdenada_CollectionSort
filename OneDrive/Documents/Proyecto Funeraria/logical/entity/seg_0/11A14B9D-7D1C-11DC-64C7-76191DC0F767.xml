@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="11A14B9D-7D1C-11DC-64C7-76191DC0F767" name="Panteon">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:30:39 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID Lote" id="F7422742-8CCA-898C-1D77-B4C14F4FE939">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:30:56 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Lote" id="489709A9-7FEA-4B97-FED3-76AAA618C3C9">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:31:09 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Disponibilidad" id="881DCDFC-1BAA-14A0-BE59-2C067FC1FFB8">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:31:26 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Costo" id="CD26AC4A-7352-C9B7-16C9-2351EC5B6E67">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:31:41 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A9DF2CE9-9C9E-227A-51AA-1F73B97EF98F" name="Panteon PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:31:08 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F7422742-8CCA-898C-1D77-B4C14F4FE939</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

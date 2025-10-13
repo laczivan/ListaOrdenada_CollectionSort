@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="48FEB901-7DCB-1C5F-DBF8-02045A9BF7E0" name="Empleado">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:10:00 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID Empleado" id="B77763A6-E65D-AADC-1CD8-34FCE3477FC8">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:10:18 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nombre" id="AE26B6E8-9442-6A0A-44B1-1B50323B6C2E">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:10:39 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Telefono" id="33BA2AC7-FCDF-2234-DF31-81AD00F1814D">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:12:25 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Direccion" id="1B11D10F-A3F6-E60E-77C1-3472404D7CF7">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:12:44 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Salario" id="EF86458E-FFDF-6ADB-A864-BD30759B8688">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:12:58 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Dias Trabajo" id="458A0CB4-3387-C84A-99D6-3830774F8E57">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:13:26 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7D9334D7-7311-F954-DCC2-E5870BC41E59" name="Empleado PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:10:38 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B77763A6-E65D-AADC-1CD8-34FCE3477FC8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

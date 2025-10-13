@@ -1,0 +1,81 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A4620D24-A253-8473-D644-F503C0BF6EFE" name="Cliente">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 18:57:35 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Clientes" id="1CC1D371-35DC-8462-3F6C-F750E25DE2B7">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 18:59:00 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nombre" id="87FC6B7E-D89B-D193-BF6F-071C58F0F17C">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:00:13 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Direccion" id="C7FB73CC-196C-0E89-7D9B-3EE5372D5E11">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:00:47 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Telefono" id="413FC43D-B283-93F0-2759-5FA872EBC26D">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 19:01:03 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="31987DDD-8459-E463-4A74-249F4C559F37" name="Cliente PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 18:59:49 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>1CC1D371-35DC-8462-3F6C-F750E25DE2B7</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

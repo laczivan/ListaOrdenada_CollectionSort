@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="931362DA-871C-754E-E3F4-920691692BB7" mainViewID="859C8D2F-B823-E4A3-60F4-D4351129A7E5">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-13 18:56:43 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
