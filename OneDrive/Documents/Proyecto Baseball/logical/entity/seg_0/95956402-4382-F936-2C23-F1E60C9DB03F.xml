@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="95956402-4382-F936-2C23-F1E60C9DB03F" name="CUSTOMER">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:38:57 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Number" id="2BBEE753-21DE-AB66-C6C9-3183778C76D6">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:39:11 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="1EDF069D-7EEB-EADF-93B1-798E5103D468">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:39:33 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Addres" id="323818B7-9B67-5893-171C-460CE32ACD9C">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:39:58 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Phne number" id="7C5735D2-2B8C-9CB9-492D-5968FF415146">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:40:13 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Current balance" id="EF5FE93B-023A-86B5-06F7-F5140956FD66">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:40:30 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Team they belong to" id="7D0FB3DC-BD13-C0F4-927E-2B86A39EDD2A">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:40:51 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id" id="250C17EF-26FF-C2ED-2EFF-DDBB089449B1">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 19:09:19 UTC</createdTime>
+<generatorID>2D41D6E7-8CD8-248B-2839-D63BFB3A585D</generatorID>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>E3B96F31-058B-AF26-9063-EA62CFECD352</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="6C6B3C7A-227C-792F-97A8-2BAF0AB2A191" name="Customer PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:39:31 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2BBEE753-21DE-AB66-C6C9-3183778C76D6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

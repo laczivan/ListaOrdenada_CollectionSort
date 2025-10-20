@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="79D45592-227D-1006-5C4E-68BACDFAFB0F" mainViewID="EF1E2389-DCBC-A851-3AD0-DD6E9AA15FEC">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:38:33 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

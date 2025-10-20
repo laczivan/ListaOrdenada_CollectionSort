@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="holi" directorySegmentName="seg_0" id="463A3DC0-CBFC-0032-BA5F-7D4816499693">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:59:21 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<sourcePk>B721548F-6640-6824-71FC-786933AA87DD</sourcePk>
+<targetPk>1B6B5F89-4B80-30B9-54D6-E6D69F149E4F</targetPk>
+<identifying>false</identifying>
+<nameOnSource>on</nameOnSource>
+<nameOnTarget>include</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>766E18F7-AB86-0735-1CAD-5B39AA1B971E</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>96C4070A-B66C-047E-56B7-C3B6789C13B1</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

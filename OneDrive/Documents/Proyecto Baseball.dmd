@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Proyecto Baseball" id="29C05ACD-7E37-5178-6287-5BD05842EB46" version="3.5">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:38:33 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>29C05ACD-7E37-5178-6287-5BD05842EB46</designId>
+</OSDM_Design>

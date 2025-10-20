@@ -1,0 +1,93 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="107829C9-21E9-A6D5-5822-B460C5BDB60A" name="SALES REPRESENTATIVE">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:43:11 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id" id="E3B96F31-058B-AF26-9063-EA62CFECD352">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:43:50 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="DC495201-987D-8D03-B075-5686CD4F632F">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:44:04 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Address" id="5C0D6AB2-E4B4-0DDA-C40C-DD93537AF286">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:44:14 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Phone number" id="1D25D67F-A95D-625C-2236-B9FE6F9069C4">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:44:31 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Comission rate" id="F97D6929-177B-EB29-79C0-12CC63570D93">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:45:22 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="365CF51B-6F04-5942-3D22-975CF4744D0A" name="SALES REPRESENTATIVE PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:44:03 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E3B96F31-058B-AF26-9063-EA62CFECD352</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

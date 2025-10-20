@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_4" directorySegmentName="seg_0" id="90044E2A-0243-81CA-B877-A6AFD52DCF4C">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:58:18 UTC</createdTime>
+<ownerDesignName>Proyecto Baseball</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>Include</nameOnSource>
+<nameOnTarget>part of</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>DB99284C-F2A3-629F-CF65-749C2AE70EAB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>766E18F7-AB86-0735-1CAD-5B39AA1B971E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
