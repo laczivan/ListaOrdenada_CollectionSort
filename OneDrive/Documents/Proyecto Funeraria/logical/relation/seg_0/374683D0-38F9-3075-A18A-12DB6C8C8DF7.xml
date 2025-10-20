@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_6" directorySegmentName="seg_0" id="374683D0-38F9-3075-A18A-12DB6C8C8DF7">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-17 18:50:45 UTC</createdTime>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<sourcePk>7836BC35-EEFE-A2DA-7B74-D84742A129A9</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>FBD7FB7B-921D-BBE3-A587-F8507B78D826</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>4237AAD5-277B-4308-82C0-3FEACB96E3E2</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

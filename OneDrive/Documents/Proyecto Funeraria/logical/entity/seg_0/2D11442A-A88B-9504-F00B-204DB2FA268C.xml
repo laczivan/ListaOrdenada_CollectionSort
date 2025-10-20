@@ -67,6 +67,20 @@
 <logicalDatatype>LOGDT019</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="ID_Contrato" id="FF4932E0-9E58-E80F-FAA0-A5DBC8C9E817">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-17 18:48:08 UTC</createdTime>
+<generatorID>A19CBFAC-84C9-C6CD-E5ED-E7B4DC3AB17C</generatorID>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<referedAttribute>1CAC255C-F2A0-B28C-F2E2-C6665A7B178E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="AC204867-221B-C630-F8C0-471274871CEE" name="Inventario PK">

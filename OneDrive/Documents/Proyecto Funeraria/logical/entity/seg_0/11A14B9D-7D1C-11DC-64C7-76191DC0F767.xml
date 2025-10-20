@@ -68,6 +68,20 @@
 <logicalDatatype>LOGDT019</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="ID_Contrato" id="046ECC12-66D5-2C44-A47B-8821CEF3750E">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-17 18:31:02 UTC</createdTime>
+<generatorID>1F04BAF1-3EE1-3C2B-5CBF-12369162112F</generatorID>
+<ownerDesignName>Proyecto Funeraria</ownerDesignName>
+<engineerTo>
+<item key="D0BBABE9-9DBD-4633-EDA3-1611D5D7F0AE" value="true"/>
+</engineerTo>
+<referedAttribute>1CAC255C-F2A0-B28C-F2E2-C6665A7B178E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="A9DF2CE9-9C9E-227A-51AA-1F73B97EF98F" name="Panteon PK">
