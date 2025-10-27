@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="9F9BE1D1-4D79-574C-3F4B-C6EE198F6BC4">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 18:51:38 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

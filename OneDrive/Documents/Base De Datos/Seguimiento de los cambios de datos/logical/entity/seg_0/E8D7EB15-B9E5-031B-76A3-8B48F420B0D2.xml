@@ -1,0 +1,147 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E8D7EB15-B9E5-031B-76A3-8B48F420B0D2" name="ITEM">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:14:54 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id" id="6A9B6244-EF1E-C128-DBB0-2307CA40F18A">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:15:04 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Number" id="B1CA7E8B-374C-C120-3F91-66A8815DD48C">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:15:17 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="4A1FABB1-C32B-778D-286F-43B8D399AE54">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:15:38 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Descripcion" id="B240AF26-3BB0-74CE-D08E-E5B8BAA26FF2">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:15:49 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Precio" id="42FBBB0B-0DC8-5732-1F98-9ED41A9D7D69">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:16:05 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Categoria" id="747018A2-F618-1438-A5EA-A477E825EB83">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:16:14 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Color" id="9A554AAF-ED85-D738-6F2C-5D4BCC0FD003">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:16:38 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Size" id="79CCEBC3-CFEB-3069-5683-99B1F686F8E1">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:17:58 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id1" id="ADFA540D-9D23-3BE1-8072-AA205FF7C293">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:27:06 UTC</createdTime>
+<generatorID>1FC73D79-9ADA-9B5A-B652-82A2030E60CF</generatorID>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<referedAttribute>D203482B-228C-5188-0270-00278BBED482</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="75BDC55E-21AB-B6DF-FCF0-801C41F5EEC0" name="ITEM PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:15:16 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>6A9B6244-EF1E-C128-DBB0-2307CA40F18A</attributeRef>
+<attributeRef>B1CA7E8B-374C-C120-3F91-66A8815DD48C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

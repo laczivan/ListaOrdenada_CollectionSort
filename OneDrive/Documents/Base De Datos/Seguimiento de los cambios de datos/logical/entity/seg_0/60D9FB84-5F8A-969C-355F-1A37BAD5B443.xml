@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="60D9FB84-5F8A-969C-355F-1A37BAD5B443" name="ORDERED ITEM">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:04:50 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id" id="C432BECF-AC1E-B0C4-86FF-32BECE61345E">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:04:59 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Quantity ordered" id="AF542786-4997-2338-CF6F-5262F9BBF4D6">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:05:08 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Quantity shiped" id="94F0FBA2-AAD2-DDB2-15EA-6F27B38BB17D">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:05:30 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id1" id="85E726F5-B7E2-0EEC-EC97-11D094CA1DE3">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:23:33 UTC</createdTime>
+<generatorID>54FFBD92-04DB-4260-C9A5-D4C730D4AFC8</generatorID>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<referedAttribute>C7624BAE-2720-9917-90E4-D2205B33E296</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id2" id="DD61DC65-BFA0-0FFF-6A78-A83E1A290D06">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:25:58 UTC</createdTime>
+<generatorID>EB831F3D-6A5F-930F-5D77-072CFCC10D4D</generatorID>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<referedAttribute>6A9B6244-EF1E-C128-DBB0-2307CA40F18A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Number" id="67C861A8-998D-7EC9-0EE2-17B162A96D5B">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:25:58 UTC</createdTime>
+<generatorID>EB831F3D-6A5F-930F-5D77-072CFCC10D4D</generatorID>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<referedAttribute>B1CA7E8B-374C-C120-3F91-66A8815DD48C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E30B98CB-5AE5-73BC-6A50-A0072D5D4D08" name="ORDERED ITEM PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:05:07 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C432BECF-AC1E-B0C4-86FF-32BECE61345E</attributeRef>
+<attributeRef>85E726F5-B7E2-0EEC-EC97-11D094CA1DE3</attributeRef>
+<attributeRef>DD61DC65-BFA0-0FFF-6A78-A83E1A290D06</attributeRef>
+<attributeRef>67C861A8-998D-7EC9-0EE2-17B162A96D5B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

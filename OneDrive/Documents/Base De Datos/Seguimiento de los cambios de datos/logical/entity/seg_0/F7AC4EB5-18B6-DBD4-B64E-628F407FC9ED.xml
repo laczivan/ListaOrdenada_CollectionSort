@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F7AC4EB5-18B6-DBD4-B64E-628F407FC9ED" name="CUSTOMER ADDRESS">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:27:59 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id" id="AB63CE5F-E993-A748-9EFE-051516BA97C4">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:28:17 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Adress line 1" id="D3485715-A166-1C14-E66B-588843B097DB">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:28:28 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Adress line 2" id="855A568E-6533-2024-FD5B-0B187DAA3EC7">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:28:51 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="City" id="08D3FA29-ECF0-8B2B-683E-FC4A8BDED10D">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:29:09 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Postal code" id="3E2EA88D-BA16-A8C5-5CC3-44CBB3397631">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:29:24 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Number" id="3AA2E157-30F4-19E5-8793-D0ADC26E211C">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:30:10 UTC</createdTime>
+<generatorID>16BF7F6D-8854-D34E-0B45-90E0BDF5C6AA</generatorID>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<referedAttribute>7832DC6B-48E1-B703-01FB-36E62AC5ADDE</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="85FC3954-B113-5EED-8039-4982A44009ED" name="CUSTOMER ADDRESS PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:28:25 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>AB63CE5F-E993-A748-9EFE-051516BA97C4</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

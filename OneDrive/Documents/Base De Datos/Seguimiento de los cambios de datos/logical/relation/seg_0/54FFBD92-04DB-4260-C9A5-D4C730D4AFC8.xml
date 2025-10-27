@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_5" directorySegmentName="seg_0" id="54FFBD92-04DB-4260-C9A5-D4C730D4AFC8">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 19:23:10 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<engineerTo>
+<item key="2C4DF66A-675B-ADF3-704A-512FFD5F1478" value="true"/>
+</engineerTo>
+<sourcePk>60BC4A36-DCD0-BA15-3CAD-2339C1C0D229</sourcePk>
+<targetPk>E30B98CB-5AE5-73BC-6A50-A0072D5D4D08</targetPk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>315F59D7-A7F5-1EA2-A2B6-A09BE73FD128</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>60D9FB84-5F8A-969C-355F-1A37BAD5B443</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

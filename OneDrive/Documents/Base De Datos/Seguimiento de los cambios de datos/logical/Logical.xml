@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="7BDB2C2C-CA65-DF75-BBEF-2FA541BC8085" mainViewID="1E20210B-1B06-EA90-2A64-EB648EBC1E2D">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-27 18:51:38 UTC</createdTime>
+<ownerDesignName>Seguimiento de los cambios de datos</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
