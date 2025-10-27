@@ -1,0 +1,136 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="766E18F7-AB86-0735-1CAD-5B39AA1B971E" name="ITEM">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:52:25 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Number" id="3D149E6E-CC9B-D6BF-F060-DDC50C761F40">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:52:32 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="C6657123-FD71-C688-83C7-6D3BD4069A40">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:52:47 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Description" id="8657873D-8D7A-5B2B-811C-7AC84BF4FE5C">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:53:02 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Price" id="34C5A511-11BD-17A8-E67E-4DA52156D12F">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:53:14 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Category" id="EFFB8230-1CDB-F922-1131-E620E20D03CD">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:53:27 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Color" id="33D5614E-AD2B-8FB4-4AA4-2D10B5586C47">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:53:42 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Size" id="BB14AD7B-8728-A077-F36F-4B0319C09F69">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:53:55 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<deprecated>true</deprecated>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id" id="F5E3E9B2-6996-6DB8-2167-681510B4A555">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:59:55 UTC</createdTime>
+<generatorID>463A3DC0-CBFC-0032-BA5F-7D4816499693</generatorID>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>5F15572D-5735-4742-3B01-1E422A3975A3</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B721548F-6640-6824-71FC-786933AA87DD" name="ITEM PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-20 18:52:45 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3D149E6E-CC9B-D6BF-F060-DDC50C761F40</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

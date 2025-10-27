@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2C2D355F-B87C-C851-60F3-E8A27DA7DDF3" name="SEATER">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-24 18:42:50 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_SEATED" id="7C925955-FCDD-3001-CB7C-F8494089C4F6">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-24 18:43:02 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="BUILDING" id="B201FC47-7874-5967-C5E1-8D5F688EFD49">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-24 18:43:19 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DATE/TIME" id="1CFE1E76-DB81-ADC4-C9C0-6DF91B177273">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-24 18:43:34 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_CURSO" id="C3F2CD8C-2460-98ED-F074-9CB41C26A1C6">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-24 18:44:49 UTC</createdTime>
+<generatorID>B25A6EDB-21D6-1280-B78D-88C3A5E1DD39</generatorID>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<referedAttribute>E3B96F31-058B-AF26-9063-EA62CFECD352</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="90F14D5E-A6B3-469C-A2CF-4E28D187AA52" name="SEATER PK">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-24 18:44:49 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C3F2CD8C-2460-98ED-F074-9CB41C26A1C6</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

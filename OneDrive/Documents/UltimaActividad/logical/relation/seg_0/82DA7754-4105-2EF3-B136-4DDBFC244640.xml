@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_7" directorySegmentName="seg_0" id="82DA7754-4105-2EF3-B136-4DDBFC244640">
+<createdBy>zunig</createdBy>
+<createdTime>2025-10-24 18:44:23 UTC</createdTime>
+<ownerDesignName>UltimaActividad</ownerDesignName>
+<engineerTo>
+<item key="F6ADE5FE-B6D5-362A-1F10-E1E3030105BE" value="true"/>
+</engineerTo>
+<sourcePk>365CF51B-6F04-5942-3D22-975CF4744D0A</sourcePk>
+<targetPk>365CF51B-6F04-5942-3D22-975CF4744D0A</targetPk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>107829C9-21E9-A6D5-5822-B460C5BDB60A</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2B92B333-ABFD-2708-75C6-3E77671E891B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
